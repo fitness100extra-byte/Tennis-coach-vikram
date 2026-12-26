@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vikram | Head Tennis Coach — Greater Noida</title>
+  <meta name="description" content="Vikram — Head Tennis Coach at Deuce Academy, Jaypee Sports Complex, Greater Noida. 10+ years experience, NIS, AATC, PTR, RPT, CPT, B.P.Ed certified. 1-on-1 coaching, video analysis & academy recruitment." />
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --primary: #1B4332;
+      --primary-hover: #123024;
+      --text: #1F2933;
+      --muted: #52606D;
+      --border: #E4E7EB;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: rgba(250, 249, 246, 0.95);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--text); }
+    .nav-links a:hover { color: var(--primary); }
+    @media (max-width: 640px) { .nav-links { display: none; } }
+
+    .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 16px;
+      letter-spacing: -0.03em;
+    }
+    .hero p {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+    .btn-primary { background: var(--primary); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+    .btn-outline:hover { background: #EEF4F0; }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      margin-top: 44px;
+    }
+    .metric {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .metric strong { display: block; font-size: 1.5rem; color: var(--primary); }
+    .metric span { font-size: 0.88rem; color: var(--muted); }
+
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+    .section-title {
+      font-size: 1.7rem;
+      color: var(--text);
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .section-sub { color: var(--muted); margin-bottom: 32px; max-width: 680px; }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 { font-size: 1.12rem; color: var(--text); margin-bottom: 6px; }
+    .card .badge {
+      display: inline-block;
+      background: #EAF2EE;
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .card p { font-size: 0.93rem; color: var(--muted); margin-bottom: 16px; }
+    .card .btn { text-align: center; width: 100%; }
+
+    .list-clean { list-style: none; display: grid; gap: 12px; }
+    .list-clean li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 0.95rem;
+    }
+    .list-clean li strong { display: block; color: var(--text); }
+    .list-clean li span { color: var(--muted); font-size: 0.88rem; }
+
+    .timeline { display: grid; gap: 18px; }
+    .timeline-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+    }
+    .timeline-item .role { font-weight: 700; font-size: 1.05rem; color: var(--text); }
+    .timeline-item .place { color: var(--primary); font-weight: 600; font-size: 0.92rem; margin: 4px 0; }
+    .timeline-item .meta { color: var(--muted); font-size: 0.88rem; }
+
+    .contact-card {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 36px 28px;
+    }
+    .contact-card h2 { color: #FFFFFF; margin-bottom: 10px; }
+    .contact-card p { color: #DCE7E1; margin-bottom: 24px; max-width: 600px; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+    .contact-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .contact-box small { display: block; color: #C2D6CC; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; }
+    .contact-box a, .contact-box span { color: #FFFFFF; font-weight: 600; font-size: 0.95rem; word-break: break-word; }
+    .btn-white { background: #FFFFFF; color: var(--primary); }
+    .btn-white:hover { background: #F0F4F2; }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Vikram</a>
+      <nav class="nav-links">
+        <a href="#players">Players</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#services">Services</a>
+        <a href="#gear">Gear</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Head Tennis Coach • Greater Noida</div>
+        <h1>Vikram</h1>
+        <p>Former national tennis player and certified High-Performance Tennis Coach with 10+ years of experience developing nationally ranked junior and competitive players at Deuce Academy, Jaypee Sports Complex, Greater Noida.</p>
+        <div class="btn-row">
+          <a href="https://wa.me/919555999358?text=Hi%20Vikram,%20I%20would%20like%20to%20enquire%20about%20tennis%20coaching." class="btn btn-primary" target="_blank" rel="noopener">WhatsApp: +91 95559 99358</a>
+          <a href="tel:+919555999358" class="btn btn-outline">Call Now</a>
+        </div>
+        <div class="metrics">
+          <div class="metric"><strong>10+ Years</strong><span>Coaching Experience</span></div>
+          <div class="metric"><strong>8+ Top Players</strong><span>National &amp; State Ranked</span></div>
+          <div class="metric"><strong>NIS • AATC</strong><span>PTR • RPT • CPT Certified</span></div>
+          <div class="metric"><strong>B.P.Ed</strong><span>Physical Education &amp; Yoga</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="players">
+      <div class="container">
+        <h2 class="section-title">Notable Player Achievements</h2>
+        <p class="section-sub">Competitive junior and senior players trained and mentored toward national, CBSE, and state-level rankings.</p>
+        <div class="grid-4">
+          <div class="card">
+            <div>
+              <span class="badge">India Rank 1</span>
+              <h3>Yuvaan Garg</h3>
+              <p>National Top-Ranked Junior Player — coached for technical consistency and match-play composure.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <span class="badge">Top Ranked</span>
+              <h3>Shatakshi Chaudhari</h3>
+              <p>Competitive junior player developed in high-intensity tactical and physical conditioning sessions.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <span class="badge">High Performer</span>
+              <h3>Shaurya Bhardwaj</h3>
+              <p>Actively competing player focused on aggressive baseline play, serve power, and tournament readiness.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <span class="badge">National Level</span>
+              <h3>Miraya Agrawal</h3>
+              <p>Junior competitive player trained in structured footwork, stroke mechanics, and match strategy.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <span class="badge">3x CBSE National Champion</span>
+              <h3>Nirvaan</h3>
+              <p>Three-time CBSE National Champion developed through disciplined on-court drills and mental focus.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <span class="badge">AITA U-12 India Rank 15</span>
+              <h3>Manya Dua</h3>
+              <p>3x CBSE National Champion &amp; AITA Under-12 India Rank 15 competitive junior player.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <span class="badge">Top 200 Women (India)</span>
+              <h3>Shubhi Chaudhari</h3>
+              <p>Ranked among the Top 200 Women in India with high-performance match preparation.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <span class="badge">Ranked Competitor</span>
+              <h3>Vibha Chaudhari</h3>
+              <p>Competitive tennis athlete trained in tactical point construction and endurance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2 class="section-title">Coaching Experience</h2>
+        <p class="section-sub">Leading on-court tennis development, junior high-performance programs, and school sports initiatives.</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="role">Head Tennis Coach</div>
+            <div class="place">Deuce Academy — Jaypee Sports Complex, Block B, Jaypee Greens, Greater Noida, UP</div>
+            <div class="meta">April 2022 – Present • Leading academy training, tournament preparation &amp; private 1-on-1 coaching.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="role">Head Coach &amp; Senior Sports Coach</div>
+            <div class="place">Grads International School — Greater Noida, UP</div>
+            <div class="meta">November 2017 – Present • Overseeing school-wide sports programs and athletics coaching.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="role">Tennis Coach (Part-Time)</div>
+            <div class="place">Shiv Nadar School</div>
+            <div class="meta">April 2022 – March 2024 • Junior tennis skill development and school team coaching.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="container">
+        <h2 class="section-title">Certifications &amp; Education</h2>
+        <p class="section-sub">Recognized national and international coaching credentials in tennis, fitness, injury prevention, and yoga.</p>
+        <div class="grid-2">
+          <div>
+            <h3 style="margin-bottom: 14px; color: var(--primary);">Certifications</h3>
+            <ul class="list-clean">
+              <li><strong>NIS Six-Week Certificate Course in Lawn Tennis</strong><span>Sports Authority of India (SAI), Bangalore</span></li>
+              <li><strong>Australasian Academy of Tennis Coaches (AATC)</strong><span>Certified Tennis Coach</span></li>
+              <li><strong>Professional Tennis Registry (PTR)</strong><span>Certified Tennis Professional</span></li>
+              <li><strong>Registro Profesional de Tenis (RPT)</strong><span>Certified Tennis Coach</span></li>
+              <li><strong>Certified Personal Trainer (CPT)</strong><span>Strength &amp; Conditioning</span></li>
+              <li><strong>Sports Injury Prevention Specialist</strong><span>Athlete Recovery &amp; Mobility</span></li>
+              <li><strong>Yoga Instructor</strong><span>Morarji Desai National Institute of Yoga, Delhi</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-bottom: 14px; color: var(--primary);">Education</h3>
+            <ul class="list-clean">
+              <li><strong>Bachelor of Physical Education (B.P.Ed)</strong><span>Prof. Raju Bhaiya University</span></li>
+              <li><strong>Bachelor of Arts (B.A.)</strong><span>IEC University, Himachal Pradesh</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title">Coaching Services &amp; Recruitment</h2>
+        <p class="section-sub">Book personalized coaching sessions, remote video analysis, or connect for academy and international coaching roles.</p>
+        <div class="grid-3">
+          <div class="card">
+            <div>
+              <h3>Tennis Video Analysis</h3>
+              <p>Remote stroke, serve, and match-play feedback delivered to help players fix technical gaps and tactical decisions.</p>
+            </div>
+            <a class="btn btn-primary" href="https://wa.me/919555999358?text=Hi%20Vikram,%20I%20would%20like%20to%20book%20a%20Tennis%20Video%20Analysis%20session." target="_blank" rel="noopener">Book Video Analysis</a>
+          </div>
+          <div class="card">
+            <div>
+              <h3>1-on-1 Coaching Session</h3>
+              <p>Personalized on-court training tailored for juniors and competitive players focusing on technique, footwork, and match pressure.</p>
+            </div>
+            <a class="btn btn-primary" href="https://wa.me/919555999358?text=Hi%20Vikram,%20I%20would%20like%20to%20book%20a%201-on-1%20Coaching%20Session." target="_blank" rel="noopener">Book 1-on-1 Session</a>
+          </div>
+          <div class="card">
+            <div>
+              <h3>Academy &amp; International Recruitment</h3>
+              <p>Available for Head Coach, High-Performance, and international school or academy coaching opportunities.</p>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/919555999358?text=Hi%20Vikram,%20I%20would%20like%20to%20discuss%20a%20coaching/recruitment%20opportunity." target="_blank" rel="noopener">Discuss Opportunities</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gear">
+      <div class="container">
+        <h2 class="section-title">Coach’s Recommended Gear</h2>
+        <p class="section-sub">Need help choosing the right tennis equipment for your age and playing level? Tap below to get curated links on WhatsApp.</p>
+        <div class="grid-3">
+          <div class="card">
+            <div>
+              <h3>Tennis Rackets &amp; Strings</h3>
+              <p>Curated racket and string recommendations matched to age, swing style, and competitive level.</p>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/919555999358?text=Hi%20Vikram,%20please%20share%20the%20best%20tennis%20racket/string%20link%20for%20my%20level." target="_blank" rel="noopener">Get Link on WhatsApp</a>
+          </div>
+          <div class="card">
+            <div>
+              <h3>Tennis Shoes &amp; Apparel</h3>
+              <p>High-grip hard-court shoes and breathable match wear built for speed and durability.</p>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/919555999358?text=Hi%20Vikram,%20please%20share%20recommended%20tennis%20shoe%20links." target="_blank" rel="noopener">Get Link on WhatsApp</a>
+          </div>
+          <div class="card">
+            <div>
+              <h3>Balls, Grips &amp; Training Aids</h3>
+              <p>Practice balls, overgrips, dampeners, and footwork gear used in daily sessions.</p>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/919555999358?text=Hi%20Vikram,%20please%20share%20links%20for%20tennis%20balls/grips/accessories." target="_blank" rel="noopener">Get Link on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="border-bottom: none;">
+      <div class="container">
+        <div class="contact-card">
+          <h2>Get in Touch</h2>
+          <p>Reach out for private coaching enquiries, junior training programs, video analysis, or recruitment discussions.</p>
+          <div class="contact-grid">
+            <div class="contact-box">
+              <small>Phone &amp; WhatsApp</small>
+              <a href="tel:+919555999358">+91 95559 99358</a>
+            </div>
+            <div class="contact-box">
+              <small>Email</small>
+              <a href="mailto:vikramtennis58@gmail.com">vikramtennis58@gmail.com</a>
+            </div>
+            <div class="contact-box">
+              <small>Academy Location</small>
+              <span>Deuce Academy, Jaypee Sports Complex, Block B, Jaypee Greens, Greater Noida, Uttar Pradesh</span>
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-white" href="https://wa.me/919555999358?text=Hi%20Vikram,%20I%20found%20your%20tennis%20coaching%20website." target="_blank" rel="noopener">Message on WhatsApp</a>
+            <a class="btn btn-outline" style="color:#FFFFFF; border-color:rgba(255,255,255,0.6); background:transparent;" href="tel:+919555999358">Call +91 95559 99358</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Vikram — Head Tennis Coach, Deuce Academy, Jaypee Sports Complex, Greater Noida.
+    </div>
+  </footer>
+
+</body>
+</html>
